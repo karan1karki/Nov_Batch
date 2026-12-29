@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing</title>
+</head>
+<body>
+    <div>
+        <h1>Welcome to testing with connecting the python server</h1>
+        <a href="/about">About</a>
+
+        <div>
+            <table border="1">
+                <tr>
+                    <th> College Name</th>
+                    <th> Students </th>
+                </tr>
+                {% for data in datas %}
+                <tr>
+                    <td>{{ data.college_name }}</td>
+                    <td>{{ data.students }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+</body>
+</html>

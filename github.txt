@@ -1,0 +1,9 @@
+For new github adding file
+git init -> adding git inside our folder
+git add . -> adding file all inside the git
+git branch -m Main -> targeting to main branch
+git commit -m "<Message>" -> process to upload inside github
+git remote add origin link_copy -> connecting the repro and our folder
+git push -u origin main -> uploading inside github page
+
+For updating the old github file
