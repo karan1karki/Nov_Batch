@@ -11,3 +11,12 @@ git add .
 git commit -m "Updating the class file"
 git branch -m main
 git push -u origin main
+
+For installing the files
+open the terminal or command prompt
+make the location correct
+git clone copied_link_paste
+you will see the folder inside that location
+
+When we install old version but new is there in github
+git pull
