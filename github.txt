@@ -7,3 +7,7 @@ git remote add origin link_copy -> connecting the repro and our folder
 git push -u origin main -> uploading inside github page
 
 For updating the old github file
+git add .
+git commit -m "Updating the class file"
+git branch -m main
+git push -u origin main
